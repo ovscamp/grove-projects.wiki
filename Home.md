@@ -2,3 +2,5 @@ Welcome to the grove-projects wiki! These are projects by OVS Summer Campers 201
 
 Projects by:
 * [[MrSittig]]
+
+Feel free to add yourself to the list above, and contribute your own projects.
